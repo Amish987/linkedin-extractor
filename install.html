@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Install LinkedIn Data Extractor</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #0a66c2 0%, #004182 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      color: white;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 24px;
+      background: white;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo svg { width: 36px; height: 36px; color: #0a66c2; }
+    h1 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+    .subtitle { opacity: 0.9; margin-bottom: 32px; font-size: 15px; line-height: 1.7; }
+    .step {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 14px;
+      padding: 20px;
+      margin: 16px 0;
+      text-align: left;
+      position: relative;
+    }
+    .step-number {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      background: #ffd700;
+      color: #1a1a1a;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 16px;
+    }
+    .step-title { font-weight: 700; font-size: 16px; margin-bottom: 8px; }
+    .step-desc { opacity: 0.85; font-size: 14px; line-height: 1.7; }
+    .step-desc code {
+      background: rgba(0,0,0,0.2);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-family: monospace;
+      font-size: 13px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 32px;
+      background: #ffd700;
+      color: #1a1a1a;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 24px;
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+    .btn:hover { background: #ffed4a; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(255,215,0,0.4); }
+    .btn svg { width: 20px; height: 20px; }
+    .note {
+      margin-top: 24px;
+      padding: 16px;
+      background: rgba(255,215,0,0.1);
+      border: 1px solid rgba(255,215,0,0.3);
+      border-radius: 10px;
+      font-size: 13px;
+      opacity: 0.95;
+      text-align: left;
+    }
+    .note strong { display: block; margin-bottom: 8px; color: #ffd700; }
+    .version { margin-top: 20px; opacity: 0.5; font-size: 12px; }
+    @media (max-width: 400px) {
+      .card { padding: 24px; }
+      .step { padding-right: 50px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+      </svg>
+    </div>
+
+    <h1>LinkedIn Data Extractor</h1>
+    <p class="subtitle">Extract LinkedIn search results to Excel/JSON in one click — Free, no signup, 100% offline</p>
+
+    <div class="step">
+      <span class="step-number">1</span>
+      <div class="step-title">Download the ZIP file</div>
+      <div class="step-desc">Click the button below to download <code>linkedin-extractor-direct.zip</code>.</div>
+    </div>
+
+    <div class="step">
+      <span class="step-number">2</span>
+      <div class="step-title">Open Chrome Extensions page</div>
+      <div class="step-desc">Type this in Chrome address bar: <code>chrome://extensions/</code></div>
+    </div>
+
+    <div class="step">
+      <span class="step-number">3</span>
+      <div class="step-title">Enable Developer Mode</div>
+      <div class="step-desc">Top-right corner, toggle <strong>Developer mode</strong> ON.</div>
+    </div>
+
+    <div class="step">
+      <span class="step-number">4</span>
+      <div class="step-title">Drag & drop the ZIP file</div>
+      <div class="step-desc">Drag <code>linkedin-extractor-direct.zip</code> onto the extensions page. It installs instantly!</div>
+    </div>
+
+    <a class="btn" href="linkedin-extractor-direct.zip" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="17 8 12 3 7 8"></polyline>
+        <line x1="12" y1="3" x2="12" y2="15"></line>
+      </svg>
+      Download & Install (60 KB)
+    </a>
+
+    <div class="note">
+      <strong>⚡ Important:</strong> This is a one-time install. After installation, the extension stays in your Chrome toolbar. For updates, repeat these steps.
+    </div>
+
+    <div class="version">v1.0.0 | Free forever | 10 profiles/day</div>
+  </div>
+</body>
+</html>
